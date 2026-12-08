@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Thoughtful skincare from around the world. Discover GlowbyB's LED therapy mask, organic-first skincare and feel-good beauty rituals."
+    />
+    <meta name="theme-color" content="#f8f6f1" />
+    <title>GlowbyB — Skincare, without borders</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Complimentary EU shipping on orders over €75</span>
+      <span class="announcement-note">Organic-minded · recycle-conscious · globally sourced</span>
+    </div>
+
+    <header class="site-header">
+      <button class="menu-toggle icon-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <a class="wordmark" href="#" aria-label="GlowbyB home">GlowbyB<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop all</a>
+        <a href="#shop" data-nav-filter="Asia">Asian beauty</a>
+        <a href="#shop" data-nav-filter="Africa">African botanicals</a>
+        <a href="#promise">Our promise</a>
+      </nav>
+      <button class="cart-button" type="button" aria-label="Open shopping bag">
+        Bag <span class="cart-count" aria-live="polite">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> SKINCARE, WITHOUT BORDERS</p>
+          <h1>Good skin<br />knows no <em>boundaries.</em></h1>
+          <p class="hero-description">
+            A considered collection of skin rituals and hardworking formulas,
+            gathered from the cultures that know them best.
+          </p>
+          <a class="button button-dark" href="#shop">Discover the collection <span aria-hidden="true">↗</span></a>
+          <div class="hero-footnote"><span class="mini-star">✳</span> Curated with care. Made to make a difference.</div>
+        </div>
+        <div class="hero-image" role="img" aria-label="Sunlit skincare bottles and botanical leaves">
+          <div class="hero-image-label">A world of<br />wellness</div>
+          <div class="hero-image-caption"><span>01 / 04</span><span>THE GLOBAL SKIN EDIT</span></div>
+        </div>
+        <div class="hero-side-note">BEAUTY FROM EVERYWHERE · FOR EVERY YOU</div>
+      </section>
+
+      <section class="origin-strip" aria-label="Our sources">
+        <p>Beauty wisdom, gathered worldwide</p>
+        <div><span class="origin-icon">◉</span> SEOUL, KOREA</div>
+        <div><span class="origin-icon">✳</span> PARIS, FRANCE</div>
+        <div><span class="origin-icon">✦</span> ACCRA, GHANA</div>
+        <div><span class="origin-icon">◌</span> TOKYO, JAPAN</div>
+      </section>
+
+      <section class="shop-section section-wrap" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE GOOD SKIN EDIT</p>
+            <h2>Find your <em>ritual.</em></h2>
+          </div>
+          <p class="section-intro">Global ingredients. Thoughtful formulas.<br />A little more joy in your everyday.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter products by region">
+            <button class="filter-button active" type="button" data-filter="All">All products <span>09</span></button>
+            <button class="filter-button" type="button" data-filter="Asia">Asian beauty</button>
+            <button class="filter-button" type="button" data-filter="Europe">European skincare</button>
+            <button class="filter-button" type="button" data-filter="Africa">African botanicals</button>
+          </div>
+          <span class="sort-label">A little something for every skin</span>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card featured-product" data-region="Asia">
+            <div class="product-image product-led">
+              <span class="product-badge">THE SKIN TECH EDIT</span>
+              <button class="quick-add" type="button" aria-label="Add GlowbyB 7-Colour LED Therapy Mask to bag" data-product="GlowbyB 7-Colour LED Therapy Mask" data-price="89">+</button>
+              <div class="image-label">AT-HOME LIGHT THERAPY</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">SEOUL, KOREA · SKIN TECH</p><h3>GlowbyB 7-Colour LED Therapy Mask</h3></div>
+              <span class="price">€89</span>
+            </div>
+            <p class="product-detail">Seven light modes. One feel-good ritual.</p>
+          </article>
+
+          <article class="product-card" data-region="Asia">
+            <div class="product-image product-blue-led">
+              <span class="product-badge">BLUE &amp; RED LED CARE</span>
+              <button class="quick-add" type="button" aria-label="Add ClearBeam Blue and Red LED Acne-Care Lamp to bag" data-product="ClearBeam Blue &amp; Red LED Acne-Care Lamp" data-price="69">+</button>
+              <div class="led-device-art" role="img" aria-label="Illustration of a blue and red LED facial mask">
+                <svg viewBox="0 0 280 300" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="mask-shade" x1="0" x2="1" y1="0" y2="1">
+                      <stop offset="0" stop-color="#f8f2e7" />
+                      <stop offset="1" stop-color="#c5c6c1" />
+                    </linearGradient>
+                    <filter id="led-glow" x="-100%" y="-100%" width="300%" height="300%">
+                      <feGaussianBlur stdDeviation="3" result="blur" />
+                      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+                    </filter>
+                  </defs>
+                  <path d="M55 103 Q33 88 23 119 Q30 145 59 147 M225 103 Q247 88 257 119 Q250 145 221 147" fill="none" stroke="#aab4ca" stroke-width="8" stroke-linecap="round" />
+                  <path d="M140 25 C191 25 223 51 228 100 L215 190 C210 224 185 247 159 259 L140 278 L121 259 C95 247 70 224 65 190 L52 100 C57 51 89 25 140 25Z" fill="url(#mask-shade)" stroke="#fff" stroke-width="5" />
+                  <path d="M79 121 Q106 104 126 121 Q118 145 99 147 Q82 144 79 121Z M154 121 Q174 104 201 121 Q198 144 181 147 Q162 145 154 121Z" fill="#222b3c" />
+                  <path d="M140 130 L131 181 Q140 188 149 181Z M120 211 Q140 219 160 211" fill="none" stroke="#89909b" stroke-width="5" stroke-linecap="round" />
+                  <g filter="url(#led-glow)">
+                    <circle cx="92" cy="85" r="5" fill="#76a5fa" /><circle cx="140" cy="67" r="5" fill="#f17e8e" /><circle cx="188" cy="85" r="5" fill="#76a5fa" />
+                    <circle cx="75" cy="165" r="5" fill="#f17e8e" /><circle cx="205" cy="165" r="5" fill="#f17e8e" />
+                    <circle cx="98" cy="202" r="5" fill="#76a5fa" /><circle cx="182" cy="202" r="5" fill="#76a5fa" />
+                  </g>
+                </svg>
+              </div>
+              <div class="image-label">AT-HOME ACNE-PRONE SKIN CARE</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">SEOUL, KOREA · SKIN TECH</p><h3>ClearBeam Blue &amp; Red LED Acne-Care Lamp</h3></div>
+              <span class="price">€69</span>
+            </div>
+            <p class="product-detail">Blue and red light for an acne-prone skincare routine.</p>
+          </article>
+
+          <article class="product-card" data-region="Asia">
+            <div class="product-image product-serum">
+              <span class="product-badge">DAILY ESSENTIAL</span>
+              <button class="quick-add" type="button" aria-label="Add Dewdrop Hydrating Essence to bag" data-product="Dewdrop Hydrating Essence" data-price="28">+</button>
+              <div class="image-label">A MOMENT OF CALM</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">JEJU ISLAND · KOREA</p><h3>Dewdrop Hydrating Essence</h3></div>
+              <span class="price">€28</span>
+            </div>
+            <p class="product-detail">A dewy first step with green tea.</p>
+          </article>
+
+          <article class="product-card" data-region="Africa">
+            <div class="product-image product-oil">
+              <span class="product-badge">NATURE'S NOURISHMENT</span>
+              <button class="quick-add" type="button" aria-label="Add Baobab Glow Face Oil to bag" data-product="Baobab Glow Face Oil" data-price="36">+</button>
+              <div class="image-label">ROOTED IN RITUAL</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">GHANA · AFRICAN BOTANICALS</p><h3>Baobab Glow Face Oil</h3></div>
+              <span class="price">€36</span>
+            </div>
+            <p class="product-detail">Nourishing baobab, bottled with love.</p>
+          </article>
+
+          <article class="product-card" data-region="Europe">
+            <div class="product-image product-cleanser">
+              <span class="product-badge">SOFT RESET</span>
+              <button class="quick-add" type="button" aria-label="Add The Gentle Milk Cleanser to bag" data-product="The Gentle Milk Cleanser" data-price="24">+</button>
+              <div class="image-label">MADE FOR SLOW MORNINGS</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">PROVENCE · FRANCE</p><h3>The Gentle Milk Cleanser</h3></div>
+              <span class="price">€24</span>
+            </div>
+            <p class="product-detail">A soft, comforting daily cleanse.</p>
+          </article>
+
+          <article class="product-card" data-region="Asia">
+            <div class="product-image product-mask">
+              <span class="product-badge">THE WEEKEND RITUAL</span>
+              <button class="quick-add" type="button" aria-label="Add Cloud Nine Sleeping Mask to bag" data-product="Cloud Nine Sleeping Mask" data-price="32">+</button>
+              <div class="image-label">WAKE UP TO A SOFTER FEEL</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">TOKYO, JAPAN · NIGHT CARE</p><h3>Cloud Nine Sleeping Mask</h3></div>
+              <span class="price">€32</span>
+            </div>
+            <p class="product-detail">A cushiony overnight comfort mask.</p>
+          </article>
+
+          <article class="product-card" data-region="Europe">
+            <div class="product-image product-spf">
+              <span class="product-badge">SUN, MEET SKIN</span>
+              <button class="quick-add" type="button" aria-label="Add Everyday Veil SPF 50 to bag" data-product="Everyday Veil SPF 50" data-price="26">+</button>
+              <div class="image-label">YOUR EVERYDAY SUNSHINE</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">BIARRITZ · FRANCE</p><h3>Everyday Veil SPF 50</h3></div>
+              <span class="price">€26</span>
+            </div>
+            <p class="product-detail">Lightweight daily sun care, no fuss.</p>
+          </article>
+
+          <article class="product-card" data-region="Africa">
+            <div class="product-image product-butter">
+              <span class="product-badge">A LITTLE COMFORT</span>
+              <button class="quick-add" type="button" aria-label="Add Shea Cloud Body Butter to bag" data-product="Shea Cloud Body Butter" data-price="19">+</button>
+              <div class="image-label">A HUG IN A JAR</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">GHANA · AFRICAN BOTANICALS</p><h3>Shea Cloud Body Butter</h3></div>
+              <span class="price">€19</span>
+            </div>
+            <p class="product-detail">Whipped shea for all-over softness.</p>
+          </article>
+
+          <article class="product-card" data-region="Asia">
+            <div class="product-image product-toner">
+              <span class="product-badge">A FRESH START</span>
+              <button class="quick-add" type="button" aria-label="Add Rice Water Reset Toner to bag" data-product="Rice Water Reset Toner" data-price="22">+</button>
+              <div class="image-label">THE FRESH-FACED FEELING</div>
+            </div>
+            <div class="product-info">
+              <div><p class="product-origin">BUSAN, KOREA · DAILY CARE</p><h3>Rice Water Reset Toner</h3></div>
+              <span class="price">€22</span>
+            </div>
+            <p class="product-detail">A refreshing, feel-good skin pick-me-up.</p>
+          </article>
+        </div>
+        <p class="no-products" hidden>No products in this collection just yet. Explore all products instead.</p>
+      </section>
+
+      <section class="led-feature" id="ritual">
+        <div class="led-feature-image">
+          <span class="image-stamp">YOUR AT-HOME<br />SKIN RITUAL</span>
+        </div>
+        <div class="led-feature-copy">
+          <p class="eyebrow">A LITTLE LIGHT, A LOT OF LOVE</p>
+          <h2>Make room<br />for your <em>glow.</em></h2>
+          <p>Meet the feel-good face of your skincare ritual. Seven LED light colours, designed to complement different skincare goals, in one easy-to-use at-home mask.</p>
+          <ul class="light-modes">
+            <li><span class="mode-dot mode-red"></span><span>Red</span><small>Glow &amp; radiance</small></li>
+            <li><span class="mode-dot mode-blue"></span><span>Blue</span><small>Acne-prone skin routine</small></li>
+            <li><span class="mode-dot mode-green"></span><span>Green</span><small>Even-looking tone</small></li>
+            <li><span class="mode-dot mode-more"></span><span>+ 4 more</span><small>Your ritual, your way</small></li>
+          </ul>
+          <p class="feature-note">Blue light is included for acne-prone skincare routines. Cosmetic device, not a medical treatment; results vary. Follow the manufacturer’s instructions and eye-safety guidance.</p>
+          <a class="button button-dark" href="#shop">Meet your new ritual <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="values-section">
+        <p class="eyebrow">A MORE CONSIDERED KIND OF BEAUTY</p>
+        <div class="values-grid">
+          <article><span>01</span><h3>Picked with purpose</h3><p>We look beyond borders for ingredients and rituals worth bringing home.</p></article>
+          <article><span>02</span><h3>Kind to your routine</h3><p>Thoughtful essentials that make caring for your skin feel like caring for you.</p></article>
+          <article><span>03</span><h3>Beauty for everyone</h3><p>Different places, different skin, one welcoming space to find your feel-good.</p></article>
+        </div>
+      </section>
+
+      <section class="faces-section" id="faces">
+        <div class="faces-heading">
+          <p class="eyebrow">SKIN HAS NO SINGLE STORY</p>
+          <h2>Beauty looks like <em>all of us.</em></h2>
+          <p>Different faces, different roots, all welcome here.</p>
+        </div>
+        <div class="faces-grid">
+          <article class="face-card">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=82" alt="Black skincare model wearing a colourful patterned top" loading="lazy" />
+            <p>Black beauty, celebrated</p>
+          </article>
+          <article class="face-card">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=82" alt="Asian skincare model in soft blue light" loading="lazy" />
+            <p>Asian beauty, celebrated</p>
+          </article>
+          <article class="face-card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=700&amp;h=900&amp;q=82" alt="White skincare model with blonde hair against a dark background" loading="lazy" />
+            <p>Every skin, celebrated</p>
+          </article>
+          <article class="face-card featured-face">
+            <div class="face-placeholder" role="img" aria-label="Neutral portrait placeholder for Chanel Kibila; authorized photo to be added">
+              <span>CK</span>
+              <small>APPROVED PORTRAIT<br />TO FOLLOW</small>
+            </div>
+            <p>Chanel Kibila <span class="model-role">Featured model</span></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="promise-section" id="promise">
+        <div class="promise-heading">
+          <p class="eyebrow">A LITTLE MORE GOOD, BY DESIGN</p>
+          <h2>Care for your skin.<br />Care for <em>what comes next.</em></h2>
+          <p>Better choices should feel simple. Here’s what we’re working towards, one product at a time.</p>
+        </div>
+        <div class="promise-grid">
+          <article>
+            <span class="promise-icon" aria-hidden="true">✳</span>
+            <h3>Organic, with clarity</h3>
+            <p>We prioritise certified-organic ingredients and make each product’s certification and ingredient details clear.</p>
+          </article>
+          <article>
+            <span class="promise-icon" aria-hidden="true">↻</span>
+            <h3>Packaging with a next life</h3>
+            <p>We favour recyclable, recycled or refillable packaging where available, and encourage reusing containers when possible.</p>
+          </article>
+          <article>
+            <span class="promise-icon" aria-hidden="true">♻</span>
+            <h3>Recycle thoughtfully</h3>
+            <p>Packaging and local recycling rules vary. Check each product’s materials and your local sorting guidance before recycling.</p>
+          </article>
+        </div>
+        <p class="promise-note">Organic certification and packaging details vary by product. We’ll always aim to be clear about what each one contains and how to dispose of it.</p>
+      </section>
+
+      <section class="newsletter">
+        <div><p class="eyebrow">LET GOOD THINGS IN</p><h2>A little love<br />for your <em>inbox.</em></h2></div>
+        <form class="newsletter-form">
+          <label for="email">Get skincare notes, new finds and 10% off your first order.</label>
+          <div class="email-row"><input id="email" name="email" type="email" placeholder="Your email address" required /><button type="submit" aria-label="Subscribe">↗</button></div>
+          <p class="newsletter-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="#">GlowbyB<span>.</span></a>
+      <p>Good skin knows no boundaries.</p>
+      <div class="footer-links"><a href="#shop">Shop</a><a href="#promise">Our promise</a><a href="#faces">Beauty for everyone</a><a href="mailto:hello@glowbyb.example">Get in touch</a></div>
+      <small>© 2025 GlowbyB. Made with care, everywhere.</small>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="cart-header"><h2>Your bag <span class="drawer-count">(0)</span></h2><button class="close-cart icon-button" type="button" aria-label="Close shopping bag">×</button></div>
+      <div class="cart-items"><p class="empty-cart">Your bag is taking a little breather.</p></div>
+      <div class="cart-footer"><div class="cart-total"><span>Subtotal</span><strong>€0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-dark checkout-button" type="button">Continue to checkout <span aria-hidden="true">↗</span></button></div>
+    </aside>
+    <div class="drawer-backdrop"></div>
+  </body>
+</html>
